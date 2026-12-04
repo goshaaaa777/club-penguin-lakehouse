@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.ndjson
+data/
+*-key.json
+.env
